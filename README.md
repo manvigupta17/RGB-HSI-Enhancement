@@ -1,4 +1,6 @@
-# GNR 607 — Satellite Image Processing (RGB & HSI Component Enhancement)
+# RGB & HSI Component Enhancement for Satellite Images
+
+*Course project for GNR 607 (Satellite Image Processing), IIT Bombay*
 
 ### **Created by**
 - Mandakini Dalwee (23B0418)  
